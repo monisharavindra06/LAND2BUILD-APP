@@ -1,23 +1,22 @@
 {
   "expo": {
-    "name": "Land2Build-App",
-    "slug": "Land2Build-App",
+    "name": "Land2Build",
+    "slug": "land2build",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "land2buildapp",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.land2build.app",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.land2build.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#ffffff"
+      }
     },
     "web": {
       "output": "static",
@@ -39,6 +38,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3e30d05b-5ded-49db-9f33-66134a19dc76"
+      }
     }
   }
 }
